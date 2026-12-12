@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment secrets & local overrides
+.env
+
+# Playwright outputs
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "ts-typecheck-gate": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/typecheck-on-stop.mjs",
+        "timeout": 30
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "spartan-e2e-automation",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript Page Object Model E2E (UI & API) automation framework for the Spartan application",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui",
+    "test:e2e": "playwright test --project=e2e",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "stlc:health": "node .agents/skills/spartan-test-runner/scripts/check-health.mjs",
+    "stlc:cleanup": "node .agents/skills/spartan-test-runner/scripts/cleanup-spartans.mjs",
+    "stlc:cleanup:apply": "node .agents/skills/spartan-test-runner/scripts/cleanup-spartans.mjs --apply",
+    "stlc:triage": "node .agents/skills/spartan-failure-triage/scripts/parse-results.mjs",
+    "stlc:audit": "node .agents/skills/spartan-contract-audit/scripts/audit-openapi.mjs",
+    "stlc:pr-check": "node .agents/skills/test-automation-lifecycle/scripts/prepare-pr.mjs"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^9.6.0",
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.10",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.8.2"
+  }
+}
